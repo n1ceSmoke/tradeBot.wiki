@@ -9,5 +9,6 @@ TABLE
 * profit_config_id - config that contains data about profit for paticular bot - profit level(for second order in trade), hight profit(when system signals for high profit treshold), low profit(when system signals for low profit treshold);
 
 SYSTEM
+
 When bot is created system will collect RSI info, hight, low levels, price, volume and etc for future orders. **!!!It is better to allow bot collect information for some period of time(6 hours is the best) before start trading!!!**
 
